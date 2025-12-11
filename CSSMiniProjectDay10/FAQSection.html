@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Section</title>
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: bisque;
+  }
+
+  .faq-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two columns on desktop */
+    gap: 20px;
+  }
+
+  details {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+
+  details[open] {
+    background: #f9f9f9;
+  }
+
+  summary {
+    font-weight: bold;
+    outline: none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none; /* Remove default arrow */
+  }
+
+  /* Mobile view */
+  @media (max-width: 768px) {
+    .faq-container {
+      grid-template-columns: 1fr; /* Stack vertically */
+    }
+  }
+    </style>
+</head>
+<body>
+    <h2>Frequently Asked Questions</h2>
+<div class="faq-container">
+  <details>
+    <summary>What is your return policy?</summary>
+    <p>You can return any item within 30 days of purchase.</p>
+  </details>
+
+  <details>
+    <summary>How do I track my order?</summary>
+    <p>You can track your order using the tracking link in your email.</p>
+  </details>
+
+  <details>
+    <summary>Do you offer international shipping?</summary>
+    <p>Yes, we ship to most countries worldwide.</p>
+  </details>
+
+  <details>
+    <summary>Can I cancel my order?</summary>
+    <p>Orders can be canceled within 24 hours of placement.</p>
+  </details>
+</div>
+</body>
+</html>

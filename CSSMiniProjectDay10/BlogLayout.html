@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog layout</title>
+    <style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+}
+
+/* HEADER */
+header {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* GRID LAYOUT */
+.container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    padding: 40px;
+}
+
+/* MAIN CONTENT BOX */
+.content, .sidebar {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.article {
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.article:last-child {
+    border-bottom: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
+    </style>
+</head>
+<body>
+    <header>My Blog</header>
+
+<div class="container">
+
+    <main class="content">
+        <div class="article">
+            <h3>Article 1</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi.</p>
+        </div>
+
+        <div class="article">
+            <h3>Article 2</h3>
+            <p>Quisque ac justo et eros scelerisque laoreet. Fusce non neque id purus.</p>
+        </div>
+
+        <div class="article">
+            <h3>Article 3</h3>
+            <p>Aliquam erat volutpat. Vestibulum ante ipsum primis in faucibus orci luctus.</p>
+        </div>
+    </main>
+
+    <aside class="sidebar">
+        <h3>Sidebar</h3>
+        <p>Related content, categories, or advertisements can go here.</p>
+    </aside>
+
+</div>
+
+</body>
+</html>

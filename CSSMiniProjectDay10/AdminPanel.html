@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <style>
+body {
+  margin: 0;
+  font-family: 'Inika', serif;
+  background-color: #f4f4f4;
+}
+
+.container {
+  display: grid;
+  grid-template-areas: 
+    "nav nav"
+    "sidebar content"
+    "footer footer";
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: 60px 1fr 40px;
+  min-height: 100vh;
+  gap: 10px;
+}
+
+/* Navigation */
+.nav {
+  grid-area: nav;
+  background-color: #2c3e50;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+  font-size: 1.2em;
+}
+
+/* Sidebar */
+.sidebar {
+  grid-area: sidebar;
+  background-color: #34495e;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 15px 0;
+  cursor: pointer;
+}
+
+/* Content */
+.content {
+  grid-area: content;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Widgets inside content using nested grid */
+.widgets {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.widget {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Footer */
+.footer {
+  grid-area: footer;
+  background-color: #2c3e50;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive - Collapse sidebar on mobile */
+@media (max-width: 768px) {
+  .container {
+    grid-template-areas: 
+      "nav"
+      "content"
+      "footer";
+    grid-template-columns: 1fr;
+    grid-template-rows: 60px 1fr 40px;
+  }
+
+  .sidebar {
+    display: none;
+  }
+}
+    </style>
+</head>
+<body>
+     <div class="container">
+    <nav class="nav">Admin Panel</nav>
+    <aside class="sidebar">
+      <ul>
+        <li>Dashboard</li>
+        <li>Users</li>
+        <li>Settings</li>
+        <li>Reports</li>
+      </ul>
+    </aside>
+    <main class="content">
+      <div class="widgets">
+        <div class="widget">Widget 1</div>
+        <div class="widget">Widget 2</div>
+        <div class="widget">Widget 3</div>
+        <div class="widget">Widget 4</div>
+      </div>
+    </main>
+    <footer class="footer">© 2025 Admin Panel</footer>
+  </div>    
+</body>
+</html>

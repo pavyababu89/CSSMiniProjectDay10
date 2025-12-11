@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate</title>
+    <style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: mediumspringgreen
+
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-auto-rows: 250px; /* base row height */
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card.large {
+  grid-row: span 2; /* larger cards span 2 rows */
+}
+
+.card h2 {
+  margin: 10px 0 5px 0;
+  color: #333;
+}
+
+.card p {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Responsive adjustment */
+@media (max-width: 500px) {
+  .grid-container {
+    grid-auto-rows: 200px;
+  }
+}
+    </style>
+</head>
+<body>
+    <h1>Real Estate Listings</h1>
+
+<div class="grid-container">
+  <div class="card">
+    <img src="house1.jpg" alt="House 1">
+    <h2>$350,000</h2>
+    <p>3 Bed, 2 Bath, 2000 sqft</p>
+  </div>
+  <div class="card large">
+    <img src="house2.jpg" alt="House 2">
+    <h2>$500,000</h2>
+    <p>4 Bed, 3 Bath, 3000 sqft</p>
+  </div>
+  <div class="card">
+    <img src="house3.png" alt="House 3">
+    <h2>$275,000</h2>
+    <p>2 Bed, 1 Bath, 1500 sqft</p>
+  </div>
+  <div class="card">
+    <img src="house4.png" alt="House 4">
+    <h2>$400,000</h2>
+    <p>3 Bed, 2 Bath, 2200 sqft</p>
+  </div>
+  <div class="card large">
+    <img src="house5.png" alt="House 5">
+    <h2>$600,000</h2>
+    <p>5 Bed, 4 Bath, 3500 sqft</p>
+  </div>
+</div>
+
+</body>
+</html>

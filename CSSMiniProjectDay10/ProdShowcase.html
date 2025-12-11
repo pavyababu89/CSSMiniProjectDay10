@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Showcase</title>
+    <style>
+body {
+font-family: Arial;
+margin: 0;
+padding: 20px;
+background: #f5f5f5;
+}
+
+
+.container {
+max-width: 900px;
+margin: auto;
+background-color:mediumaquamarine ;
+}
+
+
+h2 {
+text-align: center;
+margin-bottom: 20px;
+}
+
+
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 15px;
+}
+
+
+.card {
+background: #fff;
+padding: 15px;
+border-radius: 8px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+
+.card img {
+width: 100%;
+border-radius: 6px;
+}
+
+
+.title {
+font-size: 16px;
+font-weight: 600;
+margin: 10px 0 5px;
+}
+
+
+.price {
+color: #007bff;
+font-weight: 700;
+margin-bottom: 8px;
+}
+
+
+.btn {
+display: block;
+width: 100%;
+padding: 8px;
+border: none;
+background: #007bff;
+color: #fff;
+border-radius: 5px;
+cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+    <div class="container">
+<h2>Product Showcase</h2>
+
+
+<div class="grid">
+
+
+<div class="card">
+<img src="headph.jfif" alt="product">
+<div class="title">Wireless Headphones</div>
+<div class="price">$129</div>
+<button class="btn">Buy Now</button>
+</div>
+
+
+<div class="card">
+<img src="watch.jfif" alt="product">
+<div class="title">Smart Watch</div>
+<div class="price">$199</div>
+<button class="btn">Buy Now</button>
+</div>
+
+
+<div class="card">
+<img src="lamp.jfif" alt="product">
+<div class="title">Desk Lamp</div>
+<div class="price">$59</div>
+<button class="btn">Buy Now</button>
+</div>
+
+
+</div>
+</div>
+</body>
+</html>
